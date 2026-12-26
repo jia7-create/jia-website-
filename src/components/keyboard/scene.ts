@@ -280,15 +280,15 @@ export function createKeyboardScene(skills: readonly KeyboardSkill[], columns = 
       }, nodeId);
     } else if (skill.icon) {
       const iconId = newId("as");
-      doc.assets[iconId] = { id: iconId, kind: "texture", name: skill.icon, hash: `icon-${skill.name}-v4`, size: 0 };
+      doc.assets[iconId] = { id: iconId, kind: "texture", name: skill.icon, hash: `icon-${skill.name}-v5`, size: 0 };
       const logoMaterial = material(`Logo ${skill.name}`, {
-        color: "#ffffff", roughness: 0.48, transparent: true,
+        color: "#ffffff", roughness: 0.2, transparent: true,
         maps: { map: iconId, normalMap: null, roughnessMap: null },
       });
       add({ id: newId("nd"), name: `Logo ${skill.name}`, type: "mesh", materialId: logoMaterial,
-        geometry: { kind: "plane", params: { width: 0.58, height: 0.58 } },
-        transform: { ...transform([0, KIT.logoY, 0]), rotation: [-Math.PI / 2, 0, 0] },
-        visible: true, castShadow: false, receiveShadow: true, children: [] }, nodeId);
+        geometry: { kind: "plane", params: { width: 0.64, height: 0.64 } },
+        transform: { ...transform([0, KIT.logoY + 0.004, 0]), rotation: [-Math.PI / 2, 0, 0] },
+        visible: true, castShadow: false, receiveShadow: false, children: [] }, nodeId);
     }
 
     const pressedStateId = newId("st");

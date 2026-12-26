@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 128 128" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 128 128" fill="none">
   <g stroke="#fff8fb" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round">
     <path d="M26 34h52a12 12 0 0 1 12 12v22a12 12 0 0 1-12 12H48l-18 14V80h-4a12 12 0 0 1-12-12V46a12 12 0 0 1 12-12Z" fill="#fff8fb" fill-opacity="0.16"/>
     <circle cx="41" cy="57" r="4" fill="#fff8fb" stroke="none"/>
