@@ -64,7 +64,7 @@ export function createKeyboardScene(skills: readonly KeyboardSkill[], columns = 
   doc.materials = {};
   doc.environment = {
     ...doc.environment, preset: "product", shadows: true, softShadows: true,
-    exposure: 0.96, toneMapping: "linear", ao: true, bloom: true,
+    exposure: 0.94, toneMapping: "linear", ao: false, bloom: false,
   };
   doc.camera = { position: [-9, 9.6, 9], target: [0, 0.6, 0], fov: 36, parallax: 0 };
   doc.editor.grid = false;
