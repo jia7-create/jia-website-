@@ -9,7 +9,7 @@ const config = {
   // hero line; reused as Person.description + llms.txt summary
   tagline: "Designer and curious thinker",
   email: "jiaarun.10@gmail.com",
-  site: "http://localhost:3000",
+  site: "https://jia-website-one.vercel.app",
 
   get ogImg() {
     return this.site + "/assets/seo/og-image.png";
