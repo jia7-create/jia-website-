@@ -1,0 +1,45 @@
+import { cn } from "@/lib/utils"
+import Link from "next/link"
+import { BoxReveal } from "../reveal-animations"
+import { ReactNode } from "react"
+
+export const SectionHeader = ({
+  id,
+  title,
+  desc,
+  className,
+  headingClassName,
+  children,
+}: {
+  id: string;
+  title: string | ReactNode;
+  desc?: string;
+  className?: string;
+  headingClassName?: string;
+  children?: ReactNode;
+}) => {
+  return (
+
+    <div className={cn("top-[70px] sticky mb-96", className)}>
+      <Link href={`#${id}`}>
+        <BoxReveal width="100%">
+          <h2
+            className={cn(
+              "text-4xl text-center md:text-7xl font-bold",
+              "text-foreground",
+              headingClassName
+            )}
+          >
+            {title}
+          </h2>
+        </BoxReveal>
+      </Link>
+      {desc && (
+        <p className="mx-auto mt-1 line-clamp-4 max-w-3xl font-normal text-base text-center text-muted-foreground">
+          {desc}
+        </p>
+      )}
+      {children}
+    </div>
+  )
+}
