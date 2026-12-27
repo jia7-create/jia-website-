@@ -1,15 +1,16 @@
-// order = keycap layout, 5 per row (5 x 3 custom macro pad = 15 keys)
+// order = keycap layout, 4 per row (4 x 4 square custom macro pad = 16 keys)
 export enum SkillNames {
   FIGMA = "figma",
   AI = "illustrator",
   RESEARCH = "research",
-  INTERVIEWS = "interviews",
   IXD = "interaction",
-  UI = "ui",
+  INTERVIEWS = "interviews",
   H_READING = "h-reading",
   H_GAMES = "h-games",
+  UI = "ui",
   XD = "experience",
   SPATIAL = "spatial",
+  PTEDX = "p-tedx-pesu",
   P0 = "p-learning-street",
   P1 = "p-mission-pluto",
   P2 = "p-hostell",
@@ -132,10 +133,19 @@ export const SKILLS: Record<SkillNames, Skill> = {
     icon: "/assets/keyboard/logos/k-spatial.svg",
     keyboardColor: "#df85a6",
   },
-
-  // Row 3 — Selected Projects (5 keys)
-  [SkillNames.P0]: {
+  [SkillNames.PTEDX]: {
     id: 11,
+    name: "p-tedx-pesu",
+    label: "TEDx PESU",
+    shortDescription: "Project: click or press to open slide deck",
+    color: "#e62b1e",
+    icon: "/assets/keyboard/logos/k-tedx.svg",
+    keyboardColor: "#f4efe6",
+  },
+
+  // Selected Projects
+  [SkillNames.P0]: {
+    id: 12,
     name: "p-learning-street",
     label: "Learning Street",
     shortDescription: "Project: click or press to open",
@@ -144,7 +154,7 @@ export const SKILLS: Record<SkillNames, Skill> = {
     keyboardColor: "#f4efe6",
   },
   [SkillNames.P1]: {
-    id: 12,
+    id: 13,
     name: "p-mission-pluto",
     label: "Mission Pluto",
     shortDescription: "Project: click or press to open",
@@ -153,7 +163,7 @@ export const SKILLS: Record<SkillNames, Skill> = {
     keyboardColor: "#f5b0ca",
   },
   [SkillNames.P2]: {
-    id: 13,
+    id: 14,
     name: "p-hostell",
     label: "HosTell",
     shortDescription: "Project: click or press to open",
@@ -162,7 +172,7 @@ export const SKILLS: Record<SkillNames, Skill> = {
     keyboardColor: "#dcd8d0",
   },
   [SkillNames.P3]: {
-    id: 14,
+    id: 15,
     name: "p-pawtrack",
     label: "PawTrack",
     shortDescription: "Project: click or press to open",
@@ -171,7 +181,7 @@ export const SKILLS: Record<SkillNames, Skill> = {
     keyboardColor: "#df85a6",
   },
   [SkillNames.P4]: {
-    id: 15,
+    id: 16,
     name: "p-namma-metro",
     label: "Namma Metro",
     shortDescription: "Project: click or press to open",

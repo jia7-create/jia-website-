@@ -8,14 +8,19 @@ import { SectionHeader } from "./section-header";
 import SectionWrapper from "../ui/section-wrapper";
 
 const HOOKS: Record<string, [string, string]> = {
+  "tedx-pesu": [
+    "Contrast in Convergence — branding, campaigns, merch, and stage design.",
+    "Design Head · Independent digital design & visual direction (+ stage installation with Vashini)",
+  ],
   "learning-street": ["Revision that feels like playing on the street.", "UX/UI and interaction design, solo"],
-  "mission-pluto": ["Pluto is missing. Find it.", "Experience design and laser setup, team"],
+  "mission-pluto": ["Pluto is missing. Find it.", "Experience design, print field-guides, and laser setup, team"],
   hostell: ["A home away from home, in one app.", "Slot booking and laundry updates, team"],
   pawtrack: ["From street rescue to forever home.", "Research and Medicare system, team"],
   "namma-metro": ["One app for the whole commute.", "Navigation and research, team"],
 };
 
 const COVER_BG: Record<string, string> = {
+  "tedx-pesu": "#c8102e",
   "learning-street": "#FFF9D5",
   "mission-pluto": "#030303",
   hostell: "#F8F8FA",
@@ -29,16 +34,17 @@ type Look = {
   italic?: boolean; upper?: boolean; h: number; t: number;
 };
 const LOOKS: Record<string, Look> = {
-  "learning-street": { color: "#f4efe6", ink: "#2a1620", font: "var(--font-playfair)", size: 28, italic: true, h: 290, t: 72 },
-  "mission-pluto": { color: "#101010", ink: "#f4a9c4", font: "var(--font-bebas)", size: 40, upper: true, h: 325, t: 68 },
-  hostell: { color: "#e8927c", ink: "#26120f", font: "var(--font-archivo)", size: 24, upper: true, h: 270, t: 74 },
-  pawtrack: { color: "#f4a9c4", ink: "#2a1620", font: "var(--font-display)", size: 22, h: 300, t: 68 },
-  "namma-metro": { color: "#a6bc93", ink: "#1b2616", font: "var(--font-syne)", size: 19, h: 305, t: 70 },
+  "tedx-pesu": { color: "#e62b1e", ink: "#fff5f5", font: "var(--font-archivo)", size: 25, upper: true, h: 315, t: 68 },
+  "learning-street": { color: "#f4efe6", ink: "#2a1620", font: "var(--font-playfair)", size: 28, italic: true, h: 290, t: 70 },
+  "mission-pluto": { color: "#101010", ink: "#f4a9c4", font: "var(--font-bebas)", size: 40, upper: true, h: 325, t: 66 },
+  hostell: { color: "#e8927c", ink: "#26120f", font: "var(--font-archivo)", size: 24, upper: true, h: 270, t: 70 },
+  pawtrack: { color: "#f4a9c4", ink: "#2a1620", font: "var(--font-display)", size: 22, h: 300, t: 66 },
+  "namma-metro": { color: "#a6bc93", ink: "#1b2616", font: "var(--font-syne)", size: 19, h: 305, t: 68 },
 };
 const FALLBACK: Look = { color: "#f4a9c4", ink: "#2a1620", font: "var(--font-display)", size: 24, h: 280, t: 64 };
 
 const D = 200; // page width (depth of each book)
-const GAP = 14;
+const GAP = 12;
 const shade = (c: string, pct: number) => `color-mix(in srgb, ${c} ${pct}%, black)`;
 
 const vertical: React.CSSProperties = { writingMode: "vertical-rl", transform: "rotate(180deg)" };
@@ -233,12 +239,12 @@ const ProjectsSection = () => {
                     My part: {(HOOKS[current.id] ?? ["", ""])[1]}
                   </p>
                   <div className="mt-2 flex flex-wrap items-center gap-5">
-                    <button
-                      onClick={() => setOpened(current)}
-                      className="rounded-full bg-[#f4a7c1] px-6 py-2.5 text-sm font-semibold text-[#1f0d14] shadow-[0_8px_24px_rgba(244,167,193,0.3)] transition-all hover:-translate-y-0.5 hover:bg-[#f8bdd1]"
-                    >
-                      Read case study →
-                    </button>
+                      <button
+                        onClick={() => setOpened(current)}
+                        className="rounded-full bg-[#f4a7c1] px-6 py-2.5 text-sm font-semibold text-[#1f0d14] shadow-[0_8px_24px_rgba(244,167,193,0.3)] transition-all hover:-translate-y-0.5 hover:bg-[#f8bdd1]"
+                      >
+                        {current.id === "tedx-pesu" ? "Open presentation deck →" : "Read case study →"}
+                      </button>
                     <button onClick={() => setActive(null)} className="text-xs text-[#f4a7c1]/65 transition-colors hover:text-[#f4a7c1]">
                       Close book ×
                     </button>
