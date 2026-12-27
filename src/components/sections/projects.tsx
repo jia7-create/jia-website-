@@ -12,11 +12,11 @@ const HOOKS: Record<string, [string, string]> = {
     "Contrast in Convergence — branding, campaigns, merch, and stage design.",
     "Design Head · Independent digital design & visual direction (+ stage installation with Vashini)",
   ],
-  "learning-street": ["Revision that feels like playing on the street.", "UX/UI and interaction design, solo"],
-  "mission-pluto": ["Pluto is missing. Find it.", "Experience design, print field-guides, and laser setup, team"],
-  hostell: ["A home away from home, in one app.", "Slot booking and laundry updates, team"],
-  pawtrack: ["From street rescue to forever home.", "Research and Medicare system, team"],
-  "namma-metro": ["One app for the whole commute.", "Navigation and research, team"],
+  "learning-street": ["Revision that feels like playing on the street.", "UX/UI and interaction design (solo)"],
+  "mission-pluto": ["Pluto is missing. Find it.", "Experience design, print field-guides, and laser setup"],
+  hostell: ["A home away from home, in one app.", "Slot booking, laundry updates & Firebase backend sync"],
+  pawtrack: ["From street rescue to forever home.", "Medicare research & automatic hardware-to-computer sync"],
+  "namma-metro": ["One app for the whole commute.", "Offline real-time navigation & haptic stop alerts"],
 };
 
 const COVER_BG: Record<string, string> = {
